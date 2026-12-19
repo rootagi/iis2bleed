@@ -1,0 +1,30 @@
+# VM images, ISOs, disks - never commit
+vm/
+*.qcow2
+*.iso
+*.img
+*.vdi
+*.vmdk
+
+# Microsoft binaries and RE artifacts pulled from the target
+analysis/*.sys
+analysis/*.exe
+analysis/*.dll
+
+# Generated results / leaked material
+result_*.json
+lab/mock/*.json
+lab/mock/chain_leak*.json
+lab/fuzz3.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# internal RE notes (disassembly of Microsoft binary)
+analysis/*.asm
+
+# local convenience wrapper (contains lab credentials)
+run_lab.sh
+chain_leak*.json
